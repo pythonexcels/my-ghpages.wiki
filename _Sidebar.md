@@ -1,5 +1,7 @@
 # Custom Sidebar
 
+[Custom Sidebar](1-Introduction)
+
 Custom Sidebar
 
 * [Intro](1-Introduction)
